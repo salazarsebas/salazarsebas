@@ -3,19 +3,19 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=004D98&center=true&vCenter=true&width=620&lines=Founder+%40+Acachete+Labs;ZK+%2B+Blockchain+%2B+AI+Infrastructure;Rust+%7C+Cairo+%7C+Noir+%7C+Soroban;200%2B+contributors+onboarded+across+OSS;Building+what+doesn%27t+exist+yet" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=004D98&center=true&vCenter=true&width=620&lines=Founder+%40+Acachete+Labs;ZK+%2B+Blockchain+%2B+AI+Infrastructure;Rust+%7C+Cairo+%7C+Noir+%7C+Soroban;380%2B+contributors+onboarded+across+OSS;Building+what+doesn%27t+exist+yet" alt="Typing SVG"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/200%2B-Contributors%20Onboarded-004D98?style=for-the-badge&labelColor=0d1117" alt="contributors"/>
+  <img src="https://img.shields.io/badge/380%2B-Contributors%20Onboarded-004D98?style=for-the-badge&labelColor=0d1117" alt="380+ contributors onboarded"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/230%2B-Forks-A50044?style=for-the-badge&labelColor=0d1117" alt="forks"/>
+  <img src="https://img.shields.io/badge/530%2B-Forks-A50044?style=for-the-badge&labelColor=0d1117" alt="530+ forks"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/2%C3%97-Hackathon%20Winner-004D98?style=for-the-badge&labelColor=0d1117" alt="hackathon winner"/>
+  <img src="https://img.shields.io/badge/3%C3%97-Hackathon%20Prizes-004D98?style=for-the-badge&labelColor=0d1117" alt="3 hackathon prizes"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/121-Public%20Repos-A50044?style=for-the-badge&labelColor=0d1117" alt="repos"/>
+  <img src="https://img.shields.io/badge/SCF%20%2344-Awarded-A50044?style=for-the-badge&labelColor=0d1117" alt="Stellar Community Fund Round 44 award"/>
 </div>
 
 ---
@@ -30,12 +30,14 @@ I build open-source infrastructure for problems that don't have good solutions y
 
 | Project | What it does | Impact |
 |---|---|---|
+| [**LumenWipe**](https://lumenwipe.com) | Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO | Stellar Community Fund Round 44 award |
+| [**Writz Protocol**](https://www.writz.xyz) | Trustless Bitcoin lending on Stellar: real BTC collateral verified through Bitcoin SPV, no bridge or custodian, positions kept private with Groth16 proofs | 1st Place, Stellar Pulso Hackathon |
 | [**stellar-zk**](https://github.com/salazarsebas/stellar-zk) | Unified ZK DevKit for Soroban - Groth16, UltraHonk, RISC Zero on BN254 host functions | First full ZK toolchain for Stellar Protocol 25 |
-| [**Cougr**](https://github.com/salazarsebas/Cougr) | ECS framework for on-chain games - ZK proof flows, commit-reveal, account abstraction | 46+ forks · 30+ contributors · non-dilutive funding |
-| [**Akkuea**](https://github.com/salazarsebas/akkuea) | Real-world asset infra on Stellar - fractional property tokenization, contract-level KYC/AML | 230+ forks · 200+ contributors · funded via Drips |
+| [**Cougr**](https://github.com/salazarsebas/Cougr) | ECS framework for on-chain games - ZK proof flows, commit-reveal, account abstraction | 150+ forks · 100+ contributors · 2,100+ crate downloads |
+| [**Akkuea**](https://github.com/akkuea/akkuea) | Real-world asset infra on Stellar - fractional property tokenization, contract-level KYC/AML | 370+ forks · 300+ contributors · funded via Drips |
 | [**Quasar**](https://github.com/salazarsebas/Quasar) | Declarative scripting language that compiles to Soroban contract invocations | Ships XDR encoding + ABI type checking in one CLI |
 | [**PromptOS**](https://github.com/salazarsebas/PromptOS) | LLM cost-efficiency stack - caching, compression, complexity-based model router | Cuts inference costs across providers |
-| [**Zylith**](https://github.com/salazarsebas/Zylith) | Shielded Concentrated Liquidity MM for Bitcoin on Starknet | RE{DEFINE} Starknet hackathon winner |
+| [**Zylith**](https://github.com/salazarsebas/Zylith) | Privacy-native concentrated liquidity market maker for Bitcoin on Starknet | Prize winner, 5th Place, Privacy Track, RE{DEFINE} (Starknet Foundation) · Selected for Solana Latam Labs incubation |
 
 ---
 
