@@ -30,8 +30,8 @@ I build open-source infrastructure for problems that don't have good solutions y
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**LumenWipe**](https://lumenwipe.com) | Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO | Stellar Community Fund Round 44 award |
-| [**Writz Protocol**](https://www.writz.xyz) | Trustless Bitcoin lending on Stellar: real BTC collateral verified through Bitcoin SPV, no bridge or custodian, positions kept private with Groth16 proofs | 1st Place, Stellar Pulso Hackathon |
+| [**LumenWipe**](https://lumenwipe.com) | Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap, and Phoenix | Stellar Community Fund Round 44 award |
+| [**Writz Protocol**](https://www.writz.xyz) | Bitcoin lending on Stellar: lock native BTC on Bitcoin, verified through Bitcoin SPV, and borrow USDC on Stellar, with no bridge, custodian, or wrapped token | 1st Place, Stellar Pulso Hackathon · Two Instawards |
 | [**stellar-zk**](https://github.com/salazarsebas/stellar-zk) | Unified ZK DevKit for Soroban - Groth16, UltraHonk, RISC Zero on BN254 host functions | First full ZK toolchain for Stellar Protocol 25 |
 | [**Cougr**](https://github.com/salazarsebas/Cougr) | ECS framework for on-chain games - ZK proof flows, commit-reveal, account abstraction | 150+ forks · 100+ contributors · 2,100+ crate downloads |
 | [**Akkuea**](https://github.com/akkuea/akkuea) | Real-world asset infra on Stellar - fractional property tokenization, contract-level KYC/AML | 370+ forks · 300+ contributors · funded via Drips |
