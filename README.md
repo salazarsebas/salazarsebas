@@ -5,6 +5,13 @@
 <br/>
 
 <!-- touchmark:header -->
+<div align="center">
+<a href="https://github.com/salazarsebas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-dark.svg">
+  <img alt="Sebastián Salazar, Founder, Acachete Labs: 300+ contributors, 500+ forks, 900+ merged pull requests, 1k+ pull request reviews" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://crates.io/crates/cougr-core">crates.io/cougr-core</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+</div>
 <!-- /touchmark -->
 
 ---
@@ -20,6 +27,45 @@ Every number on this page is pulled from the GitHub API and package registries, 
 ## Featured Projects
 
 <!-- touchmark:projects -->
+<div align="center">
+<a href="https://github.com/akkuea/akkuea"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-akkuea-dark.svg">
+  <img alt="Akkuea: 200+ contributors, 300+ forks, 100+ stars, 500+ merged prs" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-akkuea-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea">GitHub</a></sub>
+</div>
+
+<div align="center">
+<a href="https://github.com/salazarsebas/cougr"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-dark.svg">
+  <img alt="Cougr: 1k+ downloads in 90 days, 100+ contributors, 100+ forks, 50+ stars" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/salazarsebas/cougr">GitHub</a> · <a href="https://crates.io/crates/cougr-core">crates.io</a></sub>
+</div>
+
+<div align="center">
+<a href="https://lumenwipe.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-lumenwipe-dark.svg">
+  <img alt="LumenWipe: Stellar Community Fund, Round 44 award (LumenWipe)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-lumenwipe-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o">Evidence: Stellar Community Fund, Round 44 award (LumenWipe)</a></sub>
+</div>
+
+<div align="center">
+<a href="https://www.writz.xyz"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-protocol-dark.svg">
+  <img alt="Writz Protocol: 1st Place, Pulso Hackathon Colombia (Writz Protocol)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-protocol-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail">Evidence: 1st Place, Pulso Hackathon Colombia (Writz Protocol)</a></sub>
+</div>
+
+<div align="center">
+<a href="https://github.com/salazarsebas/zylith"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-zylith-dark.svg">
+  <img alt="Zylith: 5th Place, Privacy Track, RE{DEFINE} (Zylith)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-zylith-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/salazarsebas/zylith">GitHub</a> · <a href="https://dorahacks.io/hackathon/redefine/winner">Evidence: 5th Place, Privacy Track, RE{DEFINE} (Zylith)</a></sub>
+</div>
 <!-- /touchmark -->
 
 ### More I've built
@@ -38,9 +84,23 @@ Every number on this page is pulled from the GitHub API and package registries, 
 I maintain projects that have onboarded hundreds of first-time contributors to Stellar and Soroban, and I review most of what gets merged.
 
 <!-- touchmark:maintainer -->
+<div align="center">
+<a href="https://github.com/akkuea/akkuea"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-dark.svg">
+  <img alt="Maintainer: 1k+ pull request reviews, 600+ third-party pull requests merged from 300+ contributors across 3 repositories" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea/akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">salazarsebas/cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk/stellar-zk contributors</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+</div>
 <!-- /touchmark -->
 
 <!-- touchmark:footprint -->
+<div align="center">
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas%20-user%3Asalazarsebas&amp;type=pullrequests"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/footprint-dark.svg">
+  <img alt="Merged contributions to 80+ external repositories, including electric-capital/open-dev-data, elizaOS/eliza, OFFER-HUB/offer-hub-monorepo" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/footprint-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas%20-user%3Asalazarsebas&amp;type=pullrequests">Merged PRs on GitHub</a></sub>
+</div>
 <!-- /touchmark -->
 
 ---
@@ -48,6 +108,13 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 ## Recognition
 
 <!-- touchmark:achievements -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/achievements-dark.svg">
+  <img alt="Recognition: Stellar Community Fund, Round 44 award (LumenWipe); 1st Place, Pulso Hackathon Colombia (Writz Protocol); 5th Place, Privacy Track, RE{DEFINE} (Zylith)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/achievements-light.svg" width="830">
+</picture>
+<br><sub>Sources: <a href="https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o">Stellar Community Fund, Round 44 award (LumenWipe)</a> · <a href="https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail">1st Place, Pulso Hackathon Colombia (Writz Protocol)</a> · <a href="https://dorahacks.io/hackathon/redefine/winner">5th Place, Privacy Track, RE{DEFINE} (Zylith)</a></sub>
+</div>
 <!-- /touchmark -->
 
 Writz Protocol also received two Instawards, and Zylith was selected for the Solana Latam Labs incubation program. Akkuea is funded through Drips.
@@ -57,6 +124,13 @@ Writz Protocol also received two Instawards, and Zylith was selected for the Sol
 ## Stack
 
 <!-- touchmark:stack -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-dark.svg">
+  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 13%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
+</picture>
+<br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+</div>
 <!-- /touchmark -->
 
 <div align="center">
