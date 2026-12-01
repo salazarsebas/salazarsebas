@@ -1,0 +1,71 @@
+# Touchmark configuration: https://github.com/salazarsebas/touchmark
+profile:
+  name: Sebastián Salazar
+  role: Founder, Acachete Labs
+  thesis: I build open-source infrastructure for problems that don't have good solutions yet, at the intersection of ZK cryptography, blockchain and AI.
+
+theme: instrument
+accent: blue
+
+maintained: [akkuea/akkuea, salazarsebas/cougr, stellar-zk/stellar-zk]
+exclude_owners: [akkuea, LumenWipe, WritzProtocol, stellar-zk, SunsetLabs-Game]
+
+header:
+  metrics: [contributors, forks, merged_prs, reviews]
+
+footprint:
+  limit: 6
+  pin: [electric-capital/open-dev-data, elizaOS/eliza]
+
+projects:
+  - repo: akkuea/akkuea
+    name: Akkuea
+    evidence: traction
+    metrics: [contributors, forks, stars, merged_prs]
+    stack: [TypeScript, Soroban, RWA]
+
+  - repo: salazarsebas/cougr
+    name: Cougr
+    ref: CGR-ECS
+    evidence: traction
+    packages: [{ registry: crates, name: cougr-core }]
+    metrics: [downloads_recent, contributors, forks, stars]
+    stack: [Rust, Soroban, ZK]
+
+  - name: LumenWipe
+    url: https://lumenwipe.com
+    description: Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap, Phoenix and FxDAO.
+    evidence: product
+    achievements: [scf-44]
+    stack: [TypeScript, Soroban]
+
+  - name: Writz Protocol
+    url: https://www.writz.xyz
+    description: Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, no bridge or custodian, positions kept private with Groth16 proofs.
+    evidence: product
+    achievements: [pulso]
+    stack: [Rust, Soroban, Groth16]
+
+  - repo: salazarsebas/zylith
+    name: Zylith
+    description: Privacy-native concentrated liquidity market maker for Bitcoin on Starknet.
+    evidence: recognition
+    achievements: [redefine]
+    stack: [Cairo, Starknet, ZK]
+
+achievements:
+  - id: scf-44
+    date: 2026
+    title: Stellar Community Fund, Round 44 award (LumenWipe)
+    issuer: Stellar Community Fund
+    evidence: https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o
+  - id: pulso
+    date: 2026
+    title: 1st Place, Pulso Hackathon Colombia (Writz Protocol)
+    issuer: Stellar Pulso
+    evidence: https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail
+  - id: redefine
+    date: 2026
+    title: 5th Place, Privacy Track, RE{DEFINE} (Zylith)
+    issuer: Starknet Foundation
+    evidence: https://dorahacks.io/hackathon/redefine/winner
