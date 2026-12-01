@@ -50,7 +50,7 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 <!-- touchmark:achievements -->
 <!-- /touchmark -->
 
-Zylith was also selected for the Solana Latam Labs incubation program.
+Writz Protocol also received two Instawards, and Zylith was selected for the Solana Latam Labs incubation program. Akkuea is funded through Drips.
 
 ---
 

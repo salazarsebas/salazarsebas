@@ -34,17 +34,17 @@ projects:
 
   - name: LumenWipe
     url: https://lumenwipe.com
-    description: Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap, Phoenix and FxDAO.
+    description: Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap and Phoenix.
     evidence: product
     achievements: [scf-44]
     stack: [TypeScript, Soroban]
 
   - name: Writz Protocol
     url: https://www.writz.xyz
-    description: Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, no bridge or custodian, positions kept private with Groth16 proofs.
+    description: Bitcoin lending on Stellar. Lock native BTC on Bitcoin, verified through Bitcoin SPV, and borrow USDC on Stellar, with no bridge, custodian or wrapped token.
     evidence: product
     achievements: [pulso]
-    stack: [Rust, Soroban, Groth16]
+    stack: [Rust, Soroban, Bitcoin SPV]
 
   - repo: salazarsebas/zylith
     name: Zylith
