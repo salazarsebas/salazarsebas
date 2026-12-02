@@ -10,7 +10,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-dark.svg">
   <img alt="Sebastián Salazar, Founder, Acachete Labs: 300+ contributors, 500+ forks, 900+ merged pull requests, 1k+ pull request reviews" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://crates.io/crates/cougr-core">crates.io/cougr-core</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk contributors</a> · <a href="https://github.com/salazarsebas/zylith/graphs/contributors">zylith contributors</a> · <a href="https://github.com/akkuea/akkuea/network/members">akkuea forks</a> · <a href="https://github.com/salazarsebas/cougr/network/members">cougr forks</a> · <a href="https://github.com/stellar-zk/stellar-zk/network/members">stellar-zk forks</a> · <a href="https://github.com/salazarsebas/zylith/network/members">zylith forks</a> · <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas&amp;type=pullrequests">Merged PRs</a> · <a href="https://github.com/search?q=is%3Apr%20reviewed-by%3Asalazarsebas&amp;type=pullrequests">Reviews</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
 <!-- /touchmark -->
 
@@ -127,7 +127,7 @@ Writz Protocol also received two Instawards, and Zylith was selected for the Sol
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-dark.svg">
-  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 13%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
+  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 12%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
 </picture>
 <br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
