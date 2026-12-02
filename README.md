@@ -145,6 +145,18 @@ Writz Protocol also received two Instawards, and Zylith was selected for the Sol
 
 ---
 
+## Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/output/github-contribution-grid-snake.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</div>
+
+---
+
 ## Currently Building
 
 - [`stellar-zk`](https://github.com/stellar-zk/stellar-zk): extending ZK proof verification for Soroban on Protocol 25
