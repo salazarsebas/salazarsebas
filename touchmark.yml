@@ -13,6 +13,10 @@ exclude_owners: [akkuea, LumenWipe, WritzProtocol, stellar-zk, SunsetLabs-Game]
 header:
   metrics: [contributors, forks, merged_prs, reviews]
 
+portrait:
+  image: avatar
+  columns: 56
+
 footprint:
   limit: 6
   pin: [electric-capital/open-dev-data, elizaOS/eliza]
