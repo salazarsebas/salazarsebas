@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Sebastian Salazar" width="100%"/>
+  <img src="./assets/banner.svg" alt="Sebastián Salazar" width="100%"/>
 </div>
 
 <br/>
@@ -116,6 +116,8 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 <br><sub>Sources: <a href="https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o">Stellar Community Fund, Round 44 award (LumenWipe)</a> · <a href="https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail">1st Place, Pulso Hackathon Colombia (Writz Protocol)</a> · <a href="https://dorahacks.io/hackathon/redefine/winner">5th Place, Privacy Track, RE{DEFINE} (Zylith)</a></sub>
 </div>
 <!-- /touchmark -->
+
+<br/>
 
 Writz Protocol also received two Instawards, and Zylith was selected for the Solana Latam Labs incubation program. Akkuea is funded through Drips.
 

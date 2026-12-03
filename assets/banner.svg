@@ -201,7 +201,7 @@
   <text x="450" y="108" text-anchor="middle"
         font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
         font-size="42" font-weight="700" fill="#FFFFFF">
-    Sebastian Salazar
+    Sebastián Salazar
     <animate attributeName="opacity" values="0;0;1" dur="1.8s" fill="freeze"/>
   </text>
   <text x="450" y="142" text-anchor="middle"
