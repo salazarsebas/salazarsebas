@@ -127,7 +127,7 @@ Writz Protocol also received two Instawards, and Zylith was selected for the Sol
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-dark.svg">
-  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 12%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
+  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 13%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
 </picture>
 <br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
