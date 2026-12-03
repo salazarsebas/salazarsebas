@@ -10,7 +10,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-dark.svg">
   <img alt="Sebastián Salazar, Founder, Acachete Labs: 300+ contributors, 500+ forks, 900+ merged pull requests, 1k+ pull request reviews" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/header-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk contributors</a> · <a href="https://github.com/salazarsebas/zylith/graphs/contributors">zylith contributors</a> · <a href="https://github.com/akkuea/akkuea/network/members">akkuea forks</a> · <a href="https://github.com/salazarsebas/cougr/network/members">cougr forks</a> · <a href="https://github.com/stellar-zk/stellar-zk/network/members">stellar-zk forks</a> · <a href="https://github.com/salazarsebas/zylith/network/members">zylith forks</a> · <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas&amp;type=pullrequests">Merged PRs</a> · <a href="https://github.com/search?q=is%3Apr%20reviewed-by%3Asalazarsebas&amp;type=pullrequests">Reviews</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-explorer/graphs/contributors">stellarview-explorer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-indexer/graphs/contributors">stellarview-indexer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-tui/graphs/contributors">stellarview-tui contributors</a> · <a href="https://github.com/LumenWipe/lumenwipe/graphs/contributors">lumenwipe contributors</a> · <a href="https://github.com/WritzProtocol/writz/graphs/contributors">writz contributors</a> · <a href="https://github.com/salazarsebas/zylith/graphs/contributors">zylith contributors</a> · <a href="https://github.com/akkuea/akkuea/network/members">akkuea forks</a> · <a href="https://github.com/salazarsebas/cougr/network/members">cougr forks</a> · <a href="https://github.com/stellar-zk/stellar-zk/network/members">stellar-zk forks</a> · <a href="https://github.com/StellarViewOrg/stellarview-explorer/network/members">stellarview-explorer forks</a> · <a href="https://github.com/StellarViewOrg/stellarview-indexer/network/members">stellarview-indexer forks</a> · <a href="https://github.com/StellarViewOrg/stellarview-tui/network/members">stellarview-tui forks</a> · <a href="https://github.com/LumenWipe/lumenwipe/network/members">lumenwipe forks</a> · <a href="https://github.com/WritzProtocol/writz/network/members">writz forks</a> · <a href="https://github.com/salazarsebas/zylith/network/members">zylith forks</a> · <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas&amp;type=pullrequests">Merged PRs</a> · <a href="https://github.com/search?q=is%3Apr%20reviewed-by%3Asalazarsebas&amp;type=pullrequests">Reviews</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
 <!-- /touchmark -->
 
@@ -32,7 +32,7 @@ Every number on the cards is pulled from the GitHub API and package registries, 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-akkuea-dark.svg">
   <img alt="Akkuea: 200+ contributors, 300+ forks, 100+ stars, 500+ merged prs" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-akkuea-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://github.com/akkuea/akkuea">GitHub</a></sub>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea">GitHub</a> · <a href="https://github.com/salazarsebas">@salazarsebas</a> · <a href="https://github.com/kimcascante">@kimcascante</a> · <a href="https://github.com/xJeffx23">@xJeffx23</a></sub>
 </div>
 
 <div align="center">
@@ -48,15 +48,15 @@ Every number on the cards is pulled from the GitHub API and package registries, 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-lumenwipe-dark.svg">
   <img alt="LumenWipe: Stellar Community Fund, Round 44 award (LumenWipe)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-lumenwipe-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o">Evidence: Stellar Community Fund, Round 44 award (LumenWipe)</a></sub>
+<br><sub>Sources: <a href="https://github.com/LumenWipe/lumenwipe">GitHub</a> · <a href="https://communityfund.stellar.org/submissions/recuKWaSdUL8Lkw9o">Evidence: Stellar Community Fund, Round 44 award (LumenWipe)</a> · <a href="https://github.com/salazarsebas">@salazarsebas</a> · <a href="https://github.com/miguelnietoa">@miguelnietoa</a></sub>
 </div>
 
 <div align="center">
 <a href="https://www.writz.xyz"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-protocol-dark.svg">
-  <img alt="Writz Protocol: 1st Place, Pulso Hackathon Colombia (Writz Protocol)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-protocol-light.svg" width="830">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-dark.svg">
+  <img alt="Writz Protocol: 1st Place, Pulso Hackathon Colombia (Writz Protocol)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-writz-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail">Evidence: 1st Place, Pulso Hackathon Colombia (Writz Protocol)</a></sub>
+<br><sub>Sources: <a href="https://github.com/WritzProtocol/writz">GitHub</a> · <a href="https://dorahacks.io/hackathon/stellar-pulso-hackathon/detail">Evidence: 1st Place, Pulso Hackathon Colombia (Writz Protocol)</a> · <a href="https://github.com/salazarsebas">@salazarsebas</a> · <a href="https://github.com/miguelnietoa">@miguelnietoa</a> · <a href="https://github.com/Josue19-08">@Josue19-08</a> · <a href="https://github.com/KevinMB0220">@KevinMB0220</a></sub>
 </div>
 
 <div align="center">
@@ -87,9 +87,9 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 <div align="center">
 <a href="https://github.com/akkuea/akkuea"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-dark.svg">
-  <img alt="Maintainer: 1k+ pull request reviews, 600+ third-party pull requests merged from 300+ contributors across 3 repositories" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-light.svg" width="830">
+  <img alt="Maintainer: 1k+ pull request reviews, 700+ third-party pull requests merged from 300+ contributors across 6 repositories" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-light.svg" width="830">
 </picture></a>
-<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea/akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">salazarsebas/cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk/stellar-zk contributors</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+<br><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea/akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">salazarsebas/cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk/stellar-zk contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-explorer/graphs/contributors">StellarViewOrg/stellarview-explorer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-indexer/graphs/contributors">StellarViewOrg/stellarview-indexer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-tui/graphs/contributors">StellarViewOrg/stellarview-tui contributors</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
 <!-- /touchmark -->
 
@@ -97,7 +97,7 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 <div align="center">
 <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas%20-user%3Asalazarsebas&amp;type=pullrequests"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/footprint-dark.svg">
-  <img alt="Merged contributions to 80+ external repositories, including electric-capital/open-dev-data, elizaOS/eliza, OFFER-HUB/offer-hub-monorepo" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/footprint-light.svg" width="830">
+  <img alt="Merged contributions to 70+ external repositories, including electric-capital/open-dev-data, elizaOS/eliza, Ray-Scouts/monadeum" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/footprint-light.svg" width="830">
 </picture></a>
 <br><sub>Sources: <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asalazarsebas%20-user%3Asalazarsebas&amp;type=pullrequests">Merged PRs on GitHub</a></sub>
 </div>
@@ -129,7 +129,7 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-dark.svg">
-  <img alt="Languages weighted by authorship: TypeScript 65%, Rust 13%, Solidity 10%, Python 6%, Cairo 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
+  <img alt="Languages weighted by authorship: TypeScript 77%, Rust 7%, Solidity 5%, Python 4%, Go 3%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
 </picture>
 <br><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
 </div>
@@ -161,11 +161,27 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 
 ## Where My Time Goes
 
-<!-- touchmark:focus --><!-- /touchmark -->
+<!-- touchmark:focus -->
+<div align="center">
+<a href="https://github.com/salazarsebas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-dark.svg">
+  <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 40%, WritzProtocol/writz 9%, Ray-Scouts/monadeum 8%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-04">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub>
+</div>
+<!-- /touchmark -->
 
 ## Notable Work
 
-<!-- touchmark:notable --><!-- /touchmark -->
+<!-- touchmark:notable -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/notable-dark.svg">
+  <img alt="Notable pull requests: feat(private-lend): wire a real Reflector oracle into BTC/USD pricing (WritzProtocol/writz); feat(api): authenticate contract-account owners for key management (LumenWipe/lumenwipe); feat: complete ECS framework with ZK proofs, smart accounts, and 11 game examples (salazarsebas/cougr)" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/notable-light.svg" width="830">
+</picture>
+<br><sub>Sources: <a href="https://github.com/WritzProtocol/writz/pull/162">WritzProtocol/writz#162</a> · <a href="https://github.com/LumenWipe/lumenwipe/pull/1067">LumenWipe/lumenwipe#1067</a> · <a href="https://github.com/salazarsebas/cougr/pull/34">salazarsebas/cougr#34</a></sub>
+</div>
+<!-- /touchmark -->
 
 ---
 
