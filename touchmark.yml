@@ -7,8 +7,14 @@ profile:
 theme: instrument
 accent: blue
 
-maintained: [akkuea/akkuea, salazarsebas/cougr, stellar-zk/stellar-zk]
-exclude_owners: [akkuea, LumenWipe, WritzProtocol, stellar-zk, SunsetLabs-Game]
+maintained:
+  - akkuea/akkuea
+  - salazarsebas/cougr
+  - stellar-zk/stellar-zk
+  - StellarViewOrg/stellarview-explorer
+  - StellarViewOrg/stellarview-indexer
+  - StellarViewOrg/stellarview-tui
+exclude_owners: [akkuea, LumenWipe, WritzProtocol, stellar-zk, SunsetLabs-Game, StellarViewOrg]
 
 header:
   metrics: [contributors, forks, merged_prs, reviews]
@@ -20,13 +26,17 @@ portrait:
 footprint:
   limit: 6
   pin: [electric-capital/open-dev-data, elizaOS/eliza]
+  exclude: [Kaizenode/starkiro, Kaizenode/SafeSwap]
 
 projects:
   - repo: akkuea/akkuea
     name: Akkuea
     evidence: traction
+    description: Real-estate tokenization on Stellar. Fractional property ownership with KYC and AML enforced at the contract level.
     metrics: [contributors, forks, stars, merged_prs]
     stack: [TypeScript, Soroban, RWA]
+    network: testnet
+    team: [salazarsebas, kimcascante, xJeffx23]
 
   - repo: salazarsebas/cougr
     name: Cougr
@@ -40,15 +50,21 @@ projects:
     url: https://lumenwipe.com
     description: Non-custodial tool that closes a Stellar account and recovers the XLM locked in its reserves, unwinding DeFi positions across Blend, Aquarius, Soroswap and Phoenix.
     evidence: product
+    repo: LumenWipe/lumenwipe
     achievements: [scf-44]
     stack: [TypeScript, Soroban]
+    network: mainnet
+    team: [salazarsebas, miguelnietoa]
 
   - name: Writz Protocol
     url: https://www.writz.xyz
     description: Bitcoin lending on Stellar. Lock native BTC on Bitcoin, verified through Bitcoin SPV, and borrow USDC on Stellar, with no bridge, custodian or wrapped token.
     evidence: product
+    repo: WritzProtocol/writz
     achievements: [pulso]
     stack: [Rust, Soroban, Bitcoin SPV]
+    network: testnet
+    team: [salazarsebas, miguelnietoa, Josue19-08, KevinMB0220]
 
   - repo: salazarsebas/zylith
     name: Zylith
@@ -56,6 +72,12 @@ projects:
     evidence: recognition
     achievements: [redefine]
     stack: [Cairo, Starknet, ZK]
+    network: testnet
+
+notable:
+  - WritzProtocol/writz#162
+  - LumenWipe/lumenwipe#1067
+  - salazarsebas/cougr#34
 
 achievements:
   - id: scf-44
