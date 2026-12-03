@@ -20,7 +20,7 @@ I build open-source infrastructure for problems that don't have good solutions y
 
 [**Acachete Labs**](https://acachete.xyz) is my software laboratory, working at the intersection of blockchain, ZK cryptography and AI infrastructure, in the gap where most tooling is still missing or out of reach.
 
-Every number on this page is pulled from the GitHub API and package registries, and every award links to its source. The cards refresh daily with [Touchmark](https://github.com/salazarsebas/touchmark), a tool I built so that profiles show real impact instead of activity.
+Every number on the cards is pulled from the GitHub API and package registries, and every award on them links to its source. The cards refresh daily with [Touchmark](https://github.com/salazarsebas/touchmark), a tool I built so that profiles show real impact instead of activity.
 
 ---
 
@@ -119,7 +119,7 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 
 <br/>
 
-Writz Protocol also received two Instawards, and Zylith was selected for the Solana Latam Labs incubation program. Akkuea is funded through Drips.
+Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.network/wave/orgs/2daeeb02-f150-48bc-a346-de605d992b87), [Cougr](https://www.drips.network/wave/orgs/d330e32d-a1de-49e0-ba99-f08b369e8eb8)). Writz Protocol also received two Instawards, and Zylith was selected for the Solana Latam Labs incubation program.
 
 ---
 
@@ -159,11 +159,27 @@ Writz Protocol also received two Instawards, and Zylith was selected for the Sol
 
 ---
 
-## Currently Building
+## Where My Time Goes
 
-- [`stellar-zk`](https://github.com/stellar-zk/stellar-zk): extending ZK proof verification for Soroban on Protocol 25
-- [`Cougr`](https://github.com/salazarsebas/Cougr): ECS game engine primitives for fully on-chain games
-- [`Touchmark`](https://github.com/salazarsebas/touchmark): verified impact cards for developer profiles
+<!-- touchmark:focus --><!-- /touchmark -->
+
+## Notable Work
+
+<!-- touchmark:notable --><!-- /touchmark -->
+
+---
+
+## Experience
+
+| Role | Where | Since | What came of it |
+|---|---|---|---|
+| Founder | [Acachete Labs](https://acachete.xyz) | 2026 | Software laboratory for blockchain, ZK cryptography and AI infrastructure. |
+| Co-founder | [LumenWipe](https://github.com/LumenWipe) | 2026 | Account recovery tool live on Stellar mainnet, awarded in SCF Round 44. |
+| Co-founder | [Writz Protocol](https://github.com/WritzProtocol) | 2026 | Native-BTC lending on Stellar, 1st place at the Pulso Hackathon, live on testnet. |
+| Maintainer | [StellarView](https://github.com/StellarViewOrg) | 2026 | Explorer, indexer and terminal client for Stellar. |
+| Creator and maintainer | [stellar-zk](https://github.com/stellar-zk/stellar-zk) | 2026 | ZK toolchain for Soroban on Protocol 25. |
+| Creator and maintainer | [Cougr](https://github.com/salazarsebas/cougr) | 2025 | ECS framework for on-chain games, published on crates.io and funded through Drips Wave. |
+| Maintainer | [Akkuea](https://github.com/akkuea/akkuea) | 2025 | Real-estate tokenization on Stellar, built with hundreds of first-time open-source contributors. |
 
 ---
 
