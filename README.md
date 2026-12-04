@@ -1,9 +1,3 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Sebastián Salazar" width="100%"/>
-</div>
-
-<br/>
-
 <!-- touchmark:header -->
 <div align="center">
 <a href="https://github.com/salazarsebas"><picture>
@@ -135,16 +129,6 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 </div>
 <!-- /touchmark -->
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Soroban-Stellar-004D98?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Cairo-Starknet-A50044?style=flat-square" alt="Cairo"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Noir-Aztec-004D98?style=flat-square" alt="Noir"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/ZK%20Proofs-Groth16%20%7C%20UltraHonk%20%7C%20RISC%20Zero-A50044?style=flat-square" alt="ZK"/>
-</div>
-
 ---
 
 ## Contribution Graph
@@ -204,17 +188,20 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 ## Find Me
 
 <div align="center">
-  <a href="https://acachete.xyz">
-    <img src="https://img.shields.io/badge/acachete.xyz-0d1117?style=for-the-badge&logo=firefox-browser&logoColor=004D98" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="mailto:sebastian.salazar.solano@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=A50044" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sebastian-salazar-solano/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=004D98" alt="LinkedIn"/>
-  </a>
+<a href="https://acachete.xyz"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/website-dark.svg">
+  <img alt="Website: acachete.xyz" src="./assets/find-me/website-light.svg" height="48">
+</picture></a>
+&nbsp;
+<a href="mailto:sebastian.salazar.solano@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/email-dark.svg">
+  <img alt="Email" src="./assets/find-me/email-light.svg" height="48">
+</picture></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/sebastian-salazar-solano/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/linkedin-dark.svg">
+  <img alt="LinkedIn" src="./assets/find-me/linkedin-light.svg" height="48">
+</picture></a>
 </div>
 
 <br/>
