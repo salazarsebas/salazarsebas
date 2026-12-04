@@ -4,8 +4,8 @@ profile:
   role: Founder, Acachete Labs
   thesis: I build open-source infrastructure for problems that don't have good solutions yet, at the intersection of ZK cryptography, blockchain and AI.
 
-theme: instrument
-accent: blue
+theme: folio
+accent: mono
 
 maintained:
   - akkuea/akkuea
@@ -21,7 +21,7 @@ header:
 
 portrait:
   image: avatar
-  columns: 56
+  style: halftone
 
 footprint:
   limit: 6
