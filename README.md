@@ -188,20 +188,11 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 ## Find Me
 
 <div align="center">
-<a href="https://acachete.xyz"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/website-dark.svg">
-  <img alt="Website: acachete.xyz" src="./assets/find-me/website-light.svg" height="48">
-</picture></a>
+<a href="https://acachete.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/website-dark.svg"><img alt="Website: acachete.xyz" src="./assets/find-me/website-light.svg" height="48"></picture></a>
 &nbsp;
-<a href="mailto:sebastian.salazar.solano@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/email-dark.svg">
-  <img alt="Email" src="./assets/find-me/email-light.svg" height="48">
-</picture></a>
+<a href="mailto:sebastian.salazar.solano@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/email-dark.svg"><img alt="Email" src="./assets/find-me/email-light.svg" height="48"></picture></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/sebastian-salazar-solano/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/linkedin-dark.svg">
-  <img alt="LinkedIn" src="./assets/find-me/linkedin-light.svg" height="48">
-</picture></a>
+<a href="https://www.linkedin.com/in/sebastian-salazar-solano/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/find-me/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/find-me/linkedin-light.svg" height="48"></picture></a>
 </div>
 
 <br/>
