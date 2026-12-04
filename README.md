@@ -149,7 +149,15 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 
 ## Contribution Graph
 
-<!-- touchmark:contributions --><!-- /touchmark -->
+<!-- touchmark:contributions -->
+<div align="center">
+<a href="https://github.com/salazarsebas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/contributions-dark.svg">
+  <img alt="7k+ contributions in the last year, with an animated snake eating the contribution graph" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/contributions-light.svg" width="830">
+</picture></a>
+<br><sub>Sources: <a href="https://github.com/salazarsebas">Contribution graph</a></sub>
+</div>
+<!-- /touchmark -->
 
 ---
 
