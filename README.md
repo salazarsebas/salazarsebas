@@ -151,9 +151,9 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 <div align="center">
 <a href="https://github.com/salazarsebas"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-dark.svg">
-  <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 40%, WritzProtocol/writz 9%, Ray-Scouts/monadeum 8%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
+  <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 41%, WritzProtocol/writz 9%, Ray-Scouts/monadeum 8%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
 </picture></a>
-<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-05">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
+<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-06">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
 </div>
 <!-- /touchmark -->
 
