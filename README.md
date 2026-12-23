@@ -32,7 +32,7 @@ Every number on the cards is pulled from the GitHub API and package registries, 
 <div align="center">
 <a href="https://github.com/salazarsebas/cougr"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-dark.svg">
-  <img alt="Cougr: 2k+ downloads in 90 days, 100+ contributors, 100+ forks, 70+ stars" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-light.svg" width="830">
+  <img alt="Cougr: 3k+ downloads in 90 days, 100+ contributors, 100+ forks, 80+ stars" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-light.svg" width="830">
 </picture></a>
 <p><sub>Sources: <a href="https://github.com/salazarsebas/cougr">GitHub</a> · <a href="https://crates.io/crates/cougr-core">crates.io</a></sub></p>
 </div>
@@ -81,7 +81,7 @@ I maintain projects that have onboarded hundreds of first-time contributors to S
 <div align="center">
 <a href="https://github.com/akkuea/akkuea"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-dark.svg">
-  <img alt="Maintainer: 1k+ pull request reviews, 700+ third-party pull requests merged from 400+ contributors across 6 repositories" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-light.svg" width="830">
+  <img alt="Maintainer: 1k+ pull request reviews, 800+ third-party pull requests merged from 400+ contributors across 6 repositories" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/maintainer-light.svg" width="830">
 </picture></a>
 <p><sub>Sources: <a href="https://github.com/akkuea/akkuea/graphs/contributors">akkuea/akkuea contributors</a> · <a href="https://github.com/salazarsebas/cougr/graphs/contributors">salazarsebas/cougr contributors</a> · <a href="https://github.com/stellar-zk/stellar-zk/graphs/contributors">stellar-zk/stellar-zk contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-explorer/graphs/contributors">StellarViewOrg/stellarview-explorer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-indexer/graphs/contributors">StellarViewOrg/stellarview-indexer contributors</a> · <a href="https://github.com/StellarViewOrg/stellarview-tui/graphs/contributors">StellarViewOrg/stellarview-tui contributors</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
 </div>
@@ -123,7 +123,7 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-dark.svg">
-  <img alt="Languages weighted by authorship: TypeScript 79%, Rust 7%, Solidity 5%, Python 4%, Go 2%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
+  <img alt="Languages weighted by authorship: TypeScript 78%, Rust 8%, Solidity 5%, Python 4%, Go 2%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/stack-light.svg" width="830">
 </picture>
 <p><sub>Sources: <a href="https://docs.github.com/en/graphql">GitHub API</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
 </div>
@@ -151,9 +151,9 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
 <div align="center">
 <a href="https://github.com/salazarsebas"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-dark.svg">
-  <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 39%, salazarsebas/cougr 10%, WritzProtocol/writz 9%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
+  <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 40%, WritzProtocol/writz 10%, salazarsebas/cougr 10%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
 </picture></a>
-<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-23">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
+<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-24">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
 </div>
 <!-- /touchmark -->
 
