@@ -32,7 +32,7 @@ Every number on the cards is pulled from the GitHub API and package registries, 
 <div align="center">
 <a href="https://github.com/salazarsebas/cougr"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-dark.svg">
-  <img alt="Cougr: 3k+ downloads in 90 days, 100+ contributors, 100+ forks, 80+ stars" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-light.svg" width="830">
+  <img alt="Cougr: 4k+ downloads in 90 days, 100+ contributors, 100+ forks, 80+ stars" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/project-cougr-light.svg" width="830">
 </picture></a>
 <p><sub>Sources: <a href="https://github.com/salazarsebas/cougr">GitHub</a> · <a href="https://crates.io/crates/cougr-core">crates.io</a></sub></p>
 </div>
@@ -153,7 +153,7 @@ Akkuea and Cougr are funded through Drips Wave ([Akkuea](https://www.drips.netwo
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-dark.svg">
   <img alt="Public work in the last 90 days: LumenWipe/lumenwipe 40%, WritzProtocol/writz 10%, salazarsebas/cougr 10%" src="https://raw.githubusercontent.com/salazarsebas/salazarsebas/touchmark/touchmark/focus-light.svg" width="830">
 </picture></a>
-<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-27">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
+<p><sub>Sources: <a href="https://github.com/salazarsebas?tab=overview&amp;from=2026-09-28">Contribution activity</a> · <a href="https://github.com/salazarsebas/touchmark/blob/main/docs/metrics.md">Metric definitions</a></sub></p>
 </div>
 <!-- /touchmark -->
 
